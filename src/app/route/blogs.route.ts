@@ -7,7 +7,7 @@ import {
 	updateBlog,
 	deleteBlog,
 	unsaveBlog,
-} from "../controller/blogs.controller";
+} from "../controllers/blogs.controller";
 import upload from "../middleware/upload";
 const router = Router();
 

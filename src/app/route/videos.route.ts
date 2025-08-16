@@ -9,7 +9,7 @@ import {
 	unlikeVideo,
 	unsaveVideo,
 	updateVideo,
-} from "../controller/videos.controller";
+} from "../controllers/videos.controller";
 import upload from "../middleware/upload";
 const router = Router();
 
