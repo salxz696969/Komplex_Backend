@@ -6,7 +6,7 @@ import {
 	postForumComment,
 	unlikeForumComment,
 	updateForumComment,
-} from "../controller/forum_comments.controller";
+} from "../controllers/forum_comments.controller";
 import upload from "../middleware/upload";
 const router = Router();
 
