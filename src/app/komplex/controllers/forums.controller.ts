@@ -91,7 +91,7 @@ export const getAllForums = async (
       }, {} as { [key: number]: any })
     ) as Record<number, any>[];
 
-    return res.status(200).json({ forumsWithMedia });
+    return res.status(200).json(forumsWithMedia);
   } catch (error) {
     return res.status(500).json({
       success: false,
@@ -171,7 +171,7 @@ export const getForumById = async (
       isLike: !!forumRecords[0].isLike, // Uncomment if you join userSavedForums
     };
 
-    return res.status(200).json({ forum: forumWithMedia });
+    return res.status(200).json(forumWithMedia);
   } catch (error) {
     return res.status(500).json({
       success: false,
